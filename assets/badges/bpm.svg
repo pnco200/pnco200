@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="29" viewBox="0 0 73 29" role="img" aria-label="BPM">
+  <title>BPM</title>
+  <rect width="73" height="29" rx="0" fill="#126863"/>
+  <path fill="#FFFFFF" transform="translate(11 7) scale(0.625000)" d="M2 2h8v7H2zM14 15h8v7h-8zM5 9h2v8h4v-2l3 3-3 3v-2H5zM10 4h9v6h2l-3 4-3-4h2V6h-7z"/>
+  <text x="34" y="18.37" textLength="26.9" lengthAdjust="spacingAndGlyphs" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="11" letter-spacing="1.25" fill="#FFFFFF">BPM</text>
+</svg>
