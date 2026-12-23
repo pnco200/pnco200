@@ -1,18 +1,12 @@
 ![Nicolás Panico — Desarrollo backend y full stack](assets/profile-header.svg)
 
 <p align="center">
-  <strong>Estudiante avanzado de la Licenciatura en Sistemas (UNLP) · La Plata, Argentina</strong>
+  <strong>Estudiante de Licenciatura en Sistemas (UNLP) · La Plata, Argentina</strong>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nicolas-panico-35ab5317a"><img src="assets/badges/linkedin.svg" alt="LinkedIn de Nicolás Panico"></a>
 </p>
-
-## Sobre mí
-
-Desarrollo aplicaciones web con TypeScript, Java y Python. Me interesan especialmente el backend y la integración de servicios.
-
-En [Project Planning](https://github.com/pnco200/DSSD-ONG-ProjectPlanning) integré la aplicación web con una API REST para que varias ONG pudieran coordinar tareas y seguir su avance. En [ASIS](https://github.com/pnco200/asis-community-health) desarrollé el módulo de reportes de campañas sanitarias.
 
 ## Stack tecnológico
 
