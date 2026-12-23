@@ -6,9 +6,7 @@
 
 ## Sobre mí
 
-Soy Nicolás, estudiante de Licenciatura en Sistemas en la Universidad Nacional de La Plata.
-
-Mis proyectos académicos y personales abarcan APIs REST, autenticación, modelado de datos, integración de servicios e interfaces web.
+Estudiante de Licenciatura en Sistemas en la Universidad Nacional de La Plata.
 
 ## Tecnologías
 
